@@ -40,14 +40,6 @@
 
 - Record a guessed action as an error in the same turn so the same guess does not repeat.
 
-## Available connectors
-
-- [Google Drive](/opt/hatch/connectors/google_drive/CONNECTOR.md) for finding the current file and checking its state before a destructive action.
-
-- Use `muse.connector_search` to find other connectors and `muse.skill_search` to find related skills.
-
-- If nothing here fits, look on the web for a maintained API or MCP server and set it up with [Custom Connectors and MCPs](/opt/muse/skills/custom-connector-setup/SKILL.md), or build a custom connector.
-
 ## Alternatives for better results
 
 - Keep a backup copy before a risky change so a confirmed change stays reversible.
